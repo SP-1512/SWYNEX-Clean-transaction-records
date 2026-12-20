@@ -1,0 +1,43 @@
+source_row,status,reason
+38,QUARANTINED,Missing unit_price
+61,EXCLUDED_DUPLICATE,Exact duplicate record
+78,QUARANTINED,Invalid date; expected strict YYYY-MM-DD
+85,QUARANTINED,Invalid date; expected strict YYYY-MM-DD
+90,QUARANTINED,Missing unit_price
+103,QUARANTINED,Missing unit_price
+113,QUARANTINED,Invalid date; expected strict YYYY-MM-DD
+123,QUARANTINED,Invalid date; expected strict YYYY-MM-DD
+135,QUARANTINED,Invalid date; expected strict YYYY-MM-DD
+138,EXCLUDED_DUPLICATE,Exact duplicate record
+139,EXCLUDED_DUPLICATE,Exact duplicate record
+147,QUARANTINED,Invalid date; expected strict YYYY-MM-DD
+189,EXCLUDED_DUPLICATE,Exact duplicate record
+205,QUARANTINED,Invalid date; expected strict YYYY-MM-DD
+208,EXCLUDED_DUPLICATE,Exact duplicate record
+220,QUARANTINED,Missing unit_price
+229,EXCLUDED_DUPLICATE,Exact duplicate record
+235,EXCLUDED_DUPLICATE,Exact duplicate record
+241,EXCLUDED_DUPLICATE,Exact duplicate record
+258,QUARANTINED,Invalid date; expected strict YYYY-MM-DD; Missing unit_price
+277,EXCLUDED_DUPLICATE,Exact duplicate record
+315,EXCLUDED_DUPLICATE,Exact duplicate record
+317,EXCLUDED_DUPLICATE,Exact duplicate record
+329,EXCLUDED_DUPLICATE,Exact duplicate record
+354,QUARANTINED,Invalid date; expected strict YYYY-MM-DD
+357,EXCLUDED_DUPLICATE,Exact duplicate record
+371,QUARANTINED,Missing unit_price
+384,EXCLUDED_DUPLICATE,Exact duplicate record
+392,QUARANTINED,Missing unit_price
+401,EXCLUDED_DUPLICATE,Exact duplicate record
+402,EXCLUDED_DUPLICATE,Exact duplicate record
+409,QUARANTINED,Invalid date; expected strict YYYY-MM-DD
+432,EXCLUDED_DUPLICATE,Exact duplicate record
+446,QUARANTINED,Missing unit_price
+453,EXCLUDED_DUPLICATE,Exact duplicate record
+465,EXCLUDED_DUPLICATE,Exact duplicate record
+467,EXCLUDED_DUPLICATE,Exact duplicate record
+469,EXCLUDED_DUPLICATE,Exact duplicate record
+472,EXCLUDED_DUPLICATE,Exact duplicate record
+480,EXCLUDED_DUPLICATE,Exact duplicate record
+503,EXCLUDED_DUPLICATE,Exact duplicate record
+525,EXCLUDED_DUPLICATE,Exact duplicate record

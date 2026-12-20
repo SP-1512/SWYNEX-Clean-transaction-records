@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"483 valid records, 25 duplicates removed, 17 quarantined","483 valid, 25 duplicates, 17 quarantined",PASS,Dates valid: True; returned calculations zero: True
+T02,Empty schema,Zero output rows with correct clean schema,"Clean: 0, Log: 0, Quarantine: 0",PASS,Executed cleaning function using empty dataframe with required columns
+T03,Synthetic constraint violations,Invalid date and missing unit_price rows quarantined,"2 quarantined, 0 clean",PASS,Verified invalid date and missing unit_price reasons in quality log
